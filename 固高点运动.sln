@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "固高点运动", "固高点运动\固高点运动.csproj", "{94EDA012-A7F1-4AEE-856F-9F27EAABA83F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "作业1_运动控制", "作业1_运动控制\作业1_运动控制.csproj", "{60B8F1E9-7626-4570-9F71-C1732C3C7541}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "插补运动", "插补运动\插补运动.csproj", "{61864916-E03F-4325-ADC0-32AC132C7685}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{94EDA012-A7F1-4AEE-856F-9F27EAABA83F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94EDA012-A7F1-4AEE-856F-9F27EAABA83F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94EDA012-A7F1-4AEE-856F-9F27EAABA83F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94EDA012-A7F1-4AEE-856F-9F27EAABA83F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60B8F1E9-7626-4570-9F71-C1732C3C7541}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60B8F1E9-7626-4570-9F71-C1732C3C7541}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60B8F1E9-7626-4570-9F71-C1732C3C7541}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60B8F1E9-7626-4570-9F71-C1732C3C7541}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61864916-E03F-4325-ADC0-32AC132C7685}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61864916-E03F-4325-ADC0-32AC132C7685}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61864916-E03F-4325-ADC0-32AC132C7685}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61864916-E03F-4325-ADC0-32AC132C7685}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF21A08E-071F-4BEB-A5CE-F2AE46F7234B}
+	EndGlobalSection
+EndGlobal
